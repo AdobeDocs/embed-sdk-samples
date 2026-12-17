@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adobe Express Embed SDK | Client auth provider sample</title>
+  </head>
+  <body>
+    <sp-theme scale="medium" color="light" system="express">
+      <div class="container">
+        <header>
+          <h1>Adobe Express Embed SDK</h1>
+          <sp-divider size="l"></sp-divider>
+          <h2>Client auth provider sample</h2>
+          <p>Open Generate Image with client authentication and save an image to preview it here.</p>
+        </header>
+
+        <main>
+          <img id="savedImage" src="./placeholder.svg" alt="Placeholder for your saved image." />
+          <sp-button-group>
+            <sp-button id="generateBtn" disabled>Generate Image</sp-button>
+          </sp-button-group>
+          <p id="status" role="status">Loading the Adobe Express Embed SDK…</p>
+        </main>
+      </div>
+    </sp-theme>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
