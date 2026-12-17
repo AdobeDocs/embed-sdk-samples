@@ -1,6 +1,6 @@
-# Adobe Express Embed SDK — Focused Design Editor sample for FedEx
+# Adobe Express Embed SDK — Embedded Design Editor sample
 
-A minimal host page that embeds the Adobe Express **Focused Design Editor (FDE)** with a configuration tailored to FedEx's **print** use case. It shows how to launch a template browser tethered to FDE, re-open a saved design for editing, wire up **client-based entitlement** (centralized GenAI metering), and where **partner identity** (IDPA) plugs in once it ships.
+A minimal host page that embeds the Adobe Express **Embedded Design Editor (FDE)** with a configuration tailored to the **print** use case. It shows how to launch a template browser tethered to FDE, re-open a saved design for editing, wire up **client-based entitlement** (centralized GenAI metering), and where **partner identity** (IDPA) plugs in once it ships.
 
 The frontend is plain [Vite](https://vitejs.dev/) + [Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components/); the only backend is a tiny Express endpoint that mints the entitlement token server-side.
 
@@ -9,7 +9,7 @@ The frontend is plain [Vite](https://vitejs.dev/) + [Spectrum Web Components](ht
 - **Create Design:** opens the FDE Template Browser via `module.createDesign()`.
 - **Edit Design:** edits an existing design via `module.editDesign()`.
 - **Template Browser (old):** the older `module.startFromContent()` collection-browse flow, kept for reference.
-- **Client-based entitlement:** `useClientAuth: true` plus a `clientAuthProvider` that fetches a client access token from the local token backend, so GenAI usage is metered at FedEx's level.
+- **Client-based entitlement:** `useClientAuth: true` plus a `clientAuthProvider` that fetches a client access token from the local token backend, so GenAI usage is metered at partner's level.
 
 ## Prerequisites
 

@@ -1,0 +1,31 @@
+{
+  "name": "embed-sdk-client-auth-provider",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adobe Express Embed SDK ClientAuthProvider sample for Text to Image",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "start": "vite",
+    "server": "node --env-file=server/.env server/server.js",
+    "dev": "concurrently --kill-others --names token,web \"npm:server\" \"npm:start\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test --test-timeout=15000"
+  },
+  "dependencies": {
+    "@spectrum-web-components/button": "^1.7.0",
+    "@spectrum-web-components/button-group": "^1.7.0",
+    "@spectrum-web-components/divider": "^1.7.0",
+    "@spectrum-web-components/styles": "^1.7.0",
+    "@spectrum-web-components/theme": "^1.7.0"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2",
+    "vite": "^8.4.0",
+    "vite-plugin-mkcert": "^2.1.0"
+  }
+}
